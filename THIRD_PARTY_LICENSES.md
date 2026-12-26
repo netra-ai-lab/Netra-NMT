@@ -20,7 +20,7 @@ redistributes parts of, the following.
 
 ## Brand marks
 
-`assets/symbol.png`, `assets/wordmark-latin.png` and the web UI's `symbol.svg` / `wordmark-latin.svg` are the Netra Lab marks. Use them unedited, and only to refer to Netra Lab.
+`assets/netra-logo.png`, `assets/header.png` and the web UI's `netra-logo.svg` / `favicon.svg` are the Netra Lab marks. Use them unedited, and only to refer to Netra Lab.
 
 ## Data
 
